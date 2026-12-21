@@ -1,5 +1,7 @@
 # GitHireMe
 
+🎥 [Watch the demo video](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+
 GitHireMe turns any public GitHub profile into a clear, actionable report for
 students and early-career developers preparing university, scholarship, or
 internship applications.
